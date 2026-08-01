@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-blue: oklch(25.102% 0.10709 264.12);
+  --font-sans: Arial, sans-serif;
+}
+@utility grid-cols-autofit {
+  grid-template-columns: repeat(auto-fit, minmax(13.75rem, 1fr));
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-weight: 700;
+  }
+}
+
+@layer components {
+  .button {
+    @apply transition-colors hover:bg-sky-700 rounded-full inline-block bg-blue-700 py-3 px-7;
+  }
+}
